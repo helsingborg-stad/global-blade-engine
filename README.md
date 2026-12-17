@@ -28,7 +28,7 @@ define( 'GLOBAL_BLADE_ENGINE_CLEAR_CACHE' , true );
 ```
 
 ## Built With 
-- Laravel Blade 5.8 based on standalone version benjamincrozat/blade
+- Laravel Blade (Illuminate 12 or 13), with a standalone class based on benjamincrozat/blade
 
 ## Dependencies
 - PHP ^8.3
